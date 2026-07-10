@@ -1,0 +1,6 @@
+{
+  "name": "EvalTrust Evaluation Trust and Calibration Platform",
+  "description": "An institutional evaluation governance and calibration SaaS built in red and white Thapar University branding. Features rubric design, automated grader variance logs, and proctoring controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
